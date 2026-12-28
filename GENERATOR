@@ -1,0 +1,8 @@
+def demo():
+    for i in range(1,11):
+        yield(i)
+print(demo())
+s=demo()
+print(list(s))
+for i in s:
+    print(i)
