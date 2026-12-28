@@ -1,0 +1,7 @@
+def outer(a):
+    def inner(b):
+        return a
+    return inner
+
+p=outer(2)(4)
+print(p)
