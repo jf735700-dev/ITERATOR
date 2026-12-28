@@ -1,0 +1,9 @@
+a=[1,55,9,6,5,3]
+print(a)
+d=iter(a)
+print(d.__next__())
+print(d.__next__())
+print(d.__next__())
+print(d.__next__())
+print(next(d))
+print(next(d))
