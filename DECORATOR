@@ -1,0 +1,10 @@
+def up(text):
+    return text.upper()
+def jo(text):
+    return text.join('***')
+def fun(show):
+    h=show("iam fasil")
+    print(h)
+
+fun(up)
+fun(jo)
